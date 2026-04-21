@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+data/*.db
+data/*.sqlite
+dist/
+*.log
+*.sqlite
+*.db
+*.tmp
+.DS_Store
+Thumbs.db
